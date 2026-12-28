@@ -1,11 +1,7 @@
 import java.util.Scanner;
-
 class FoodDeliveryDistanceCalculator {
-
     static int calculateDeliveryCharge(int distance) {
-
         int charge;
-
         if (distance <= 3) {
             charge = distance * 20;
         }
@@ -15,15 +11,11 @@ class FoodDeliveryDistanceCalculator {
         else {
             charge = 60 + 60 + (distance - 7) * 10;
         }
-
         return charge;
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
         int distance = sc.nextInt();
-
         System.out.println("Delivery Charge: " +
         calculateDeliveryCharge(distance));
     }
