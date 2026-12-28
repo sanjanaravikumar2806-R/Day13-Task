@@ -8,14 +8,11 @@ class OnlineShoppingDiscountCalculator {
         int premiumDiscount = 0;
         if (amount < 1000) {
             discount = 0;
-        }
-        else if (amount < 5000) {
+        } else if (amount < 5000) {
             discount = 10;
-        }
-        else if (amount < 10000) {
+        } else if (amount < 10000) {
             discount = 20;
-        }
-        else {
+        } else {
             discount = 30;
         }
         double finalAmount = amount - (amount * discount / 100);
